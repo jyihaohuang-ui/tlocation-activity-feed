@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121301,
+  "revision": 2026121302,
   "events": [
     {
       "id": "jr-tokai-2026",
@@ -500,117 +500,6 @@
           "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Postcard"
         }
       ]
-    },
-    {
-      "id": "hk-winter-2026",
-      "details": {
-        "title": "香港冬日迷你散步",
-        "summary": "尖沙咀6處特別地點可取得各地點飾品金色花苗及明信片；首次互動取得走2000步任務，獎勵為紅色照片鈕扣徽章花苗。官方會場：海港城、英皇戲院（iSQUARE）、尖沙咀碼頭巴士總站、星光大道／梳士巴利花園草地、K11 Art Mall Piazza露天廣場、K11 MUSEA 6樓Sculpture Park。需遊戲v159以上。官方僅有示意圖，尚未取得可靠經緯度，不能一鍵定位；未將一般商場中心冒充遊戲點。",
-        "timeZone": "Asia/Hong_Kong",
-        "startsAt": "2026-12-11T11:00:00+08:00",
-        "endsAt": "2026-12-21T21:00:00+08:00",
-        "annualReset": false
-      },
-      "sources": [
-        "https://pikminbloom.com/news/dec26-hk-winterminiwalk",
-        "https://lh3.googleusercontent.com/ey6knPXL_MuhuykLOhleoks2wNEwkf9EDmHKJ7uCkUY5J4dzpu0-sL_0ZaOr6gGttzskXio8DVZEFSA6I_gCxV1U7UgZDekQePjmCcBuzQ=s0"
-      ],
-      "checkedAt": "2026-12-11",
-      "points": [],
-      "coordinateAvailability": "unconfirmed"
-    },
-    {
-      "id": "holiday-2026-december",
-      "details": {
-        "title": "12月佳節活動",
-        "summary": "完成活動挑戰取得8色手搖鈴飾品花苗；收集雪花球取得活動獎勵，2025裝飾及裝飾球飾品亦登場。巨大奇異蘑菇日期：12/12–13、19–20、26–27、30–31。需遊戲v158以上。屬一般遊戲活動，無固定領取座標；時間依遊戲所在地當地時間，以下為當地鐘面時間。",
-        "timeZone": "Asia/Taipei",
-        "startsAt": "2026-12-01T00:00:00+08:00",
-        "endsAt": "2026-12-31T23:59:59+08:00",
-        "annualReset": false,
-        "playerLocalTime": true
-      },
-      "sources": [
-        "https://pikminbloom.com/news/dec26-holidayevent"
-      ],
-      "checkedAt": "2026-12-11",
-      "points": [],
-      "coordinateAvailability": "notApplicable"
-    },
-    {
-      "id": "community-day-2026-december",
-      "details": {
-        "title": "12月社群日",
-        "summary": "12/12、13任一天完成10000步可取得酢漿草花徽章；花苗成長1.5倍，種一般花瓣可讓巨大花朵開成酢漿草。須於挑戰當天開啟遊戲，12日未完成的步數不累計到13日。需遊戲v159以上。沒有固定活動座標；時間依遊戲所在地當地時間，以下為當地鐘面時間。",
-        "timeZone": "Asia/Taipei",
-        "startsAt": "2026-12-12T00:00:00+08:00",
-        "endsAt": "2026-12-13T23:59:59+08:00",
-        "annualReset": false,
-        "playerLocalTime": true
-      },
-      "sources": [
-        "https://pikminbloom.com/en/news/dec26-communityday"
-      ],
-      "checkedAt": "2026-12-11",
-      "points": [],
-      "coordinateAvailability": "notApplicable"
-    },
-    {
-      "id": "secret-caves-launch-2026",
-      "details": {
-        "title": "洞窟登場加成",
-        "summary": "神秘洞窟於12/9台北時間09:00開放，等級20可解鎖，需遊戲v158以上。暖身活動期間：探測器每次保證找到兩株花苗、花苗成長加快10%；社群日等50%成長加成時不疊加。本分頁起訖僅指登場加成，不是洞窟功能下線日期。洞窟位置依遊戲地圖及洞窟地圖顯示，沒有可保證固定的活動座標；加成起訖依遊戲所在地當地時間，以下為當地鐘面時間。",
-        "timeZone": "Asia/Taipei",
-        "startsAt": "2026-11-25T10:00:00+08:00",
-        "endsAt": "2027-01-19T23:59:59+08:00",
-        "annualReset": false,
-        "playerLocalTime": true
-      },
-      "sources": [
-        "https://pikminbloom.com/en/news/nov26-secretcaves-update"
-      ],
-      "checkedAt": "2026-12-11",
-      "points": [],
-      "coordinateAvailability": "notApplicable"
-    },
-    {
-      "id": "journey-taipei-2027-live",
-      "details": {
-        "title": "Pikmin Bloom Journey 2027 臺北實體活動",
-        "summary": "付費實體活動，票價NT$590（含稅），購票時擇一參加2027/1/30或1/31當天09:00–18:00。臺北市內Special Spot路線全程約6公里，可獲地點主題金色花苗、白蝴蝶蘭精華與限定明信片；贈品（活動地圖、紙帽、束口袋、磁鐵燈箱）於松山文創園區文化廣場09:00–18:00領取，場地08:30開放。官方尚未公布完整Special Spot座標，未將一般場館中心冒充活動點，座標待核實。",
-        "timeZone": "Asia/Taipei",
-        "startsAt": "2027-01-30T09:00:00+08:00",
-        "endsAt": "2027-01-31T18:00:00+08:00",
-        "annualReset": false
-      },
-      "sources": [
-        "https://pikminbloom.com/news/jan27-pikminbloomjourney-taipei",
-        "https://pikminbloom.com/pikmin-journey-2027-taipei",
-        "https://www.facebook.com/groups/405727347718435/permalink/1733333448291145/"
-      ],
-      "checkedAt": "2026-12-13",
-      "points": [],
-      "coordinateAvailability": "unconfirmed"
-    },
-    {
-      "id": "journey-taipei-2027-online",
-      "details": {
-        "title": "Pikmin Bloom Journey 2027 臺北線上挑戰",
-        "summary": "付費線上活動，全球可參加，票價US$9.99（或當地等值價格）。完成特殊任務取得紀念徽章與玫瑰花結飾品皮克敏金色花苗；臺北及周邊城市出現節慶蘑菇，可遠端加入。無固定會場，沒有活動座標；時間依遊戲所在地當地時間，以下為當地鐘面時間。",
-        "timeZone": "Asia/Taipei",
-        "startsAt": "2027-02-19T09:00:00+08:00",
-        "endsAt": "2027-02-21T23:59:59+08:00",
-        "annualReset": false,
-        "playerLocalTime": true
-      },
-      "sources": [
-        "https://pikminbloom.com/news/jan27-pikminbloomjourney-taipei",
-        "https://pikminbloom.com/pikmin-journey-2027-taipei",
-        "https://www.facebook.com/groups/405727347718435/permalink/1733236408300849/"
-      ],
-      "checkedAt": "2026-12-13",
-      "points": [],
-      "coordinateAvailability": "notApplicable"
     }
   ]
 }
