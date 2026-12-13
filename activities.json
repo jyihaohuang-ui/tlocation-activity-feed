@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121302,
+  "revision": 2026121303,
   "events": [
     {
       "id": "jr-tokai-2026",
@@ -498,6 +498,73 @@
           "longitude": 127.875185220507,
           "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1psf0F_jbPeqTvA9POrWWMYlEJmFAKOo",
           "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Postcard"
+        }
+      ]
+    },
+    {
+      "id": "hk-winter-2026",
+      "details": {
+        "title": "香港冬日迷你散步",
+        "summary": "免費活動，尖沙咀6處特殊地點可取得金色花苗及明信片；首次互動取得走2000步任務，獎勵為紅色照片鈕扣徽章花苗。6筆GPS及化妝品、電影院、公車站、下雪、博物館、服飾店類別來自使用者提供的Threads作者e20780113貼文截圖，非官方GPS，尚未實機驗證；作者稱已調整至花點附近。來源連結僅為作者個人頁，原貼文網址與日期待補。需遊戲v159以上，成功定位不代表已領獎。",
+        "timeZone": "Asia/Hong_Kong",
+        "startsAt": "2026-12-11T11:00:00+08:00",
+        "endsAt": "2026-12-21T21:00:00+08:00",
+        "annualReset": false
+      },
+      "sources": [
+        "https://pikminbloom.com/news/dec26-hk-winterminiwalk",
+        "https://lh3.googleusercontent.com/ey6knPXL_MuhuykLOhleoks2wNEwkf9EDmHKJ7uCkUY5J4dzpu0-sL_0ZaOr6gGttzskXio8DVZEFSA6I_gCxV1U7UgZDekQePjmCcBuzQ=s0",
+        "https://www.threads.com/@e20780113"
+      ],
+      "checkedAt": "2026-12-13",
+      "points": [
+        {
+          "id": "0bb49ea1-bd49-4f91-beb5-0abb5d261601",
+          "name": "香港冬日_1 - 海港城 - 化妝品",
+          "latitude": 22.295311,
+          "longitude": 114.168463,
+          "sourceURL": "https://www.threads.com/@e20780113",
+          "verification": "使用者2026/12/13提供Threads帳號e20780113貼文截圖，逐字轉錄GPS及飾品類別；連結僅為作者個人頁，原貼文網址及日期未獨立核實。活動會場名稱已對照官方資料；GPS與獎勵未實機驗證。"
+        },
+        {
+          "id": "0bb49ea1-bd49-4f91-beb5-0abb5d261602",
+          "name": "香港冬日_2 - 英皇戲院（iSQUARE）- 電影院",
+          "latitude": 22.296631,
+          "longitude": 114.171864,
+          "sourceURL": "https://www.threads.com/@e20780113",
+          "verification": "使用者2026/12/13提供Threads帳號e20780113貼文截圖，逐字轉錄GPS及飾品類別；連結僅為作者個人頁，原貼文網址及日期未獨立核實。活動會場名稱已對照官方資料；GPS與獎勵未實機驗證。"
+        },
+        {
+          "id": "0bb49ea1-bd49-4f91-beb5-0abb5d261603",
+          "name": "香港冬日_3 - 尖沙咀碼頭巴士總站 - 公車站",
+          "latitude": 22.293683,
+          "longitude": 114.168946,
+          "sourceURL": "https://www.threads.com/@e20780113",
+          "verification": "使用者2026/12/13提供Threads帳號e20780113貼文截圖，逐字轉錄GPS及飾品類別；連結僅為作者個人頁，原貼文網址及日期未獨立核實。活動會場名稱已對照官方資料；GPS與獎勵未實機驗證。"
+        },
+        {
+          "id": "0bb49ea1-bd49-4f91-beb5-0abb5d261604",
+          "name": "香港冬日_4 - 星光大道／梳士巴利花園草地 - 下雪",
+          "latitude": 22.294167,
+          "longitude": 114.172968,
+          "sourceURL": "https://www.threads.com/@e20780113",
+          "verification": "使用者2026/12/13提供Threads帳號e20780113貼文截圖，逐字轉錄GPS及飾品類別；連結僅為作者個人頁，原貼文網址及日期未獨立核實。活動會場名稱已對照官方資料；GPS與獎勵未實機驗證。"
+        },
+        {
+          "id": "0bb49ea1-bd49-4f91-beb5-0abb5d261605",
+          "name": "香港冬日_5 - K11 ART MALL PIAZZA 露天廣場 - 博物館",
+          "latitude": 22.297403,
+          "longitude": 114.173298,
+          "sourceURL": "https://www.threads.com/@e20780113",
+          "verification": "使用者2026/12/13提供Threads帳號e20780113貼文截圖，逐字轉錄GPS及飾品類別；連結僅為作者個人頁，原貼文網址及日期未獨立核實。活動會場名稱已對照官方資料；GPS與獎勵未實機驗證。"
+        },
+        {
+          "id": "0bb49ea1-bd49-4f91-beb5-0abb5d261606",
+          "name": "香港冬日_6 - K11 MUSEA 6F K11 Sculpture Park - 服飾店",
+          "latitude": 22.294405,
+          "longitude": 114.174629,
+          "sourceURL": "https://www.threads.com/@e20780113",
+          "verification": "使用者2026/12/13提供Threads帳號e20780113貼文截圖，逐字轉錄GPS及飾品類別；連結僅為作者個人頁，原貼文網址及日期未獨立核實。活動會場名稱已對照官方資料；GPS與獎勵未實機驗證。"
         }
       ]
     }
