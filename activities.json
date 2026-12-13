@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "revision": 2026121101,
+  "events": [
+    {
+      "id": "jr-tokai-2026",
+      "details": {
+        "title": "JR東海",
+        "summary": "東京至新大阪共34處官方活動點。首點取得步行3000步及互動2處特別地點任務，獎勵為金車票及照片徽章花苗；各點另有明信片。座標已對照官方地圖，未逐點實機驗證，成功定位不代表領獎。",
+        "timeZone": "Asia/Tokyo",
+        "startsAt": "2026-11-20T00:00:00+09:00",
+        "endsAt": "2027-02-28T23:59:59+09:00",
+        "annualReset": false
+      },
+      "sources": [
+        "https://pikminbloom.com/news/nov26-jrtokai",
+        "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+        "https://www.facebook.com/groups/405727347718435/posts/1708931180731372"
+      ],
+      "checkedAt": "2026-12-06",
+      "points": [
+        {
+          "id": "16480039-7d04-5242-8ce9-2034bf00aad6",
+          "name": "JR東海_1 - Tokyo Station (Marunouchi North Exit)",
+          "latitude": 35.6822802,
+          "longitude": 139.7661476,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "37e411bb-41f1-5c1d-a35d-a5d997bdf7c1",
+          "name": "JR東海_2 - The National Museum of Modern Art, Tokyo",
+          "latitude": 35.69063772,
+          "longitude": 139.7550278,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "b60e1e40-551f-5d17-8257-267c3ed9c2d5",
+          "name": "JR東海_3 - Shinagawa Station (Takanawa West Exit)",
+          "latitude": 35.6288592551068,
+          "longitude": 139.737991522275,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "cc8b693c-cd25-5d75-9df5-1682395dc425",
+          "name": "JR東海_4 - Maxell Aqua Park Shinagawa",
+          "latitude": 35.628178,
+          "longitude": 139.735131,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "58c5ad54-4610-5b90-9a49-5907106ee7ce",
+          "name": "JR東海_5 - Shin-Yokohama Station (North Exit)",
+          "latitude": 35.5078647056906,
+          "longitude": 139.617095648986,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "7745d60c-f51a-5075-8ee4-3fe732d1802e",
+          "name": "JR東海_6 - Shin Yokohama Prince Hotel",
+          "latitude": 35.51013937,
+          "longitude": 139.6197957,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "c88dcfa7-a78b-5e34-b16b-73e28c7860cb",
+          "name": "JR東海_7 - Odawara Station (East Exit)",
+          "latitude": 35.2558456327021,
+          "longitude": 139.156304071644,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "074e99f7-4d8f-590c-8b7b-c4e294922799",
+          "name": "JR東海_8 - Odawara Castle (Honmaru Square)",
+          "latitude": 35.25079543,
+          "longitude": 139.1540851,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "ab92af36-a49c-5ce1-8d6e-331a8954fabe",
+          "name": "JR東海_9 - Atami Station",
+          "latitude": 35.103431398488,
+          "longitude": 139.078229591709,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "d786131c-2903-5bee-83f2-a7fc7640c7cd",
+          "name": "JR東海_10 - Kinomiya Shrine",
+          "latitude": 35.09969737,
+          "longitude": 139.067964,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "55370f2b-9489-5675-93d2-ddfbeecd7573",
+          "name": "JR東海_11 - Mishima Station (South Exit)",
+          "latitude": 35.1259657883366,
+          "longitude": 138.911929954503,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "3eedd457-898b-56b1-bb10-220a13ae3ec4",
+          "name": "JR東海_12 - Rakujuen Garden",
+          "latitude": 35.12541272,
+          "longitude": 138.9112493,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "0833a3ec-c409-5713-af6d-ae577949557c",
+          "name": "JR東海_13 - Shin-Fuji Station (Mt. Fuji Exit)",
+          "latitude": 35.1424522243848,
+          "longitude": 138.662997852531,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "58a2c7fa-e6c9-5b18-8d59-c10e9410a7b9",
+          "name": "JR東海_14 - ASTY Shin-Fuji",
+          "latitude": 35.14233713,
+          "longitude": 138.6629092,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "628cdd65-9347-5ff9-9cd2-49396d53d5a2",
+          "name": "JR東海_15 - Shizuoka Station (North Exit)",
+          "latitude": 34.97222609,
+          "longitude": 138.3884892,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "ac923ca0-bf32-5f00-85ea-b6525b351c46",
+          "name": "JR東海_16 - Sunpu Castle Park (Higashi-mon Gate)",
+          "latitude": 34.97787364,
+          "longitude": 138.3848578,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "53a83441-f01d-560c-bd26-3fd6ae902af8",
+          "name": "JR東海_17 - Kakegawa Station (North Exit)",
+          "latitude": 34.76983356,
+          "longitude": 138.0148986,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "495f4415-f102-50e6-99bd-d01baaf83d8d",
+          "name": "JR東海_18 - Kakegawa Castle Park (Ticket Office)",
+          "latitude": 34.77466245,
+          "longitude": 138.0144413,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "9af014e1-8e03-5dbb-9ae1-537353d40b7f",
+          "name": "JR東海_19 - Hamamatsu Station (North Exit)",
+          "latitude": 34.70428909,
+          "longitude": 137.7342601,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "af43aed0-6fc5-5448-bb4e-f7ff733732e6",
+          "name": "JR東海_20 - Hamamatsu Castle (Tenshu-mon Gate)",
+          "latitude": 34.711729,
+          "longitude": 137.7251796,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "87a72da2-a220-5da4-9378-a76f1b9c23ca",
+          "name": "JR東海_21 - Toyohashi Station (East Exit)",
+          "latitude": 34.76345135,
+          "longitude": 137.3827775,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "05177c50-77ab-5028-9491-1e5d9fcee27c",
+          "name": "JR東海_22 - Sushi & Unagi Hanego",
+          "latitude": 34.76497794,
+          "longitude": 137.3830174,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "d92b8212-8a1c-51c7-87b9-5057338589d8",
+          "name": "JR東海_23 - Mikawa-Anjo Station (South Exit)",
+          "latitude": 34.96855711,
+          "longitude": 137.0605798,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "90aebf75-af44-56a1-b4f4-e20dfef28d6c",
+          "name": "JR東海_24 - ASTY Mikawa-Anjo",
+          "latitude": 34.96879922,
+          "longitude": 137.0604646,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "80d2fde4-2fe6-5fd6-87f4-810f84aa64f0",
+          "name": "JR東海_25 - Nagoya Station (Sakura-dori Exit)",
+          "latitude": 35.17096826,
+          "longitude": 136.8831933,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "c6458920-f26f-52b3-ad44-1a206bc4008a",
+          "name": "JR東海_26 - Noritake Garden",
+          "latitude": 35.17839339,
+          "longitude": 136.8814255,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "ef9c35c8-cec6-542f-a31a-92c7ec921268",
+          "name": "JR東海_27 - Gifu-Hashima Station (North Exit)",
+          "latitude": 35.31600423,
+          "longitude": 136.6857446,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "026bcde4-b9f5-592a-a5bd-e5ae152936f1",
+          "name": "JR東海_28 - Bell Mart Kiosk Gifu-Hashima",
+          "latitude": 35.31606332,
+          "longitude": 136.6856561,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "d9c3fa6e-b611-5fa3-98cc-65fd7c3bc32b",
+          "name": "JR東海_29 - Maibara Station (East Exit)",
+          "latitude": 35.31446292,
+          "longitude": 136.2906111,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "253d56b3-c609-5be4-86c1-51f906bb75f0",
+          "name": "JR東海_30 - Seiganji Temple",
+          "latitude": 35.3141208,
+          "longitude": 136.2951059,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "76f2e74f-a91e-54af-a120-a07512ad16cf",
+          "name": "JR東海_31 - Kyoto Station (Central Exit)",
+          "latitude": 34.98621684,
+          "longitude": 135.7587771,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "e2b3521b-a84e-5b39-9d99-7c2ee5cf0a78",
+          "name": "JR東海_32 - Kyoto Railway Museum",
+          "latitude": 34.98663993,
+          "longitude": 135.7416907,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "fd6ab324-6237-5c54-a176-6a22a7f6595a",
+          "name": "JR東海_33 - Shin-Osaka Station (South Exit)",
+          "latitude": 34.7329765,
+          "longitude": 135.4999923,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        },
+        {
+          "id": "7a7123b9-7721-512d-bb92-bc8cc860c405",
+          "name": "JR東海_34 - Original Osaka Umeda Mixed Juice, Eki Marche Shin-Osaka Sotoe",
+          "latitude": 34.73351095,
+          "longitude": 135.5012965,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1AOuBambP7EQrFcyTY-B8II9tGeoFVkg",
+          "verification": "官方活動地圖座標；未逐點實機驗證。"
+        }
+      ]
+    },
+    {
+      "id": "vivocity-2026",
+      "details": {
+        "title": "新加坡VivoCity",
+        "summary": "官方共有2個特別地點：1樓戶外廣場的藍色瑪利歐鑰匙圈花苗、中央廣場Nintendo快閃店的紅色照片徽章花苗，另有明信片。本分頁目前只有1組社團分享座標，不能保證涵蓋兩個活動點；其餘點位待核實。",
+        "timeZone": "Asia/Singapore",
+        "startsAt": "2026-11-13T00:00:00+08:00",
+        "endsAt": "2026-12-27T23:59:59+08:00",
+        "annualReset": false
+      },
+      "sources": [
+        "https://pikminbloom.com/news/nov26-vivocity-sg",
+        "https://www.facebook.com/groups/405727347718435/posts/1702218821402608"
+      ],
+      "checkedAt": "2026-12-06",
+      "points": [
+        {
+          "id": "215721fd-ba13-5c33-beb8-868fc01e5c09",
+          "name": "VivoCity_1 - 社團分享活動座標",
+          "latitude": 1.265306,
+          "longitude": 103.821615,
+          "sourceURL": "https://www.facebook.com/groups/405727347718435/posts/1702218821402608",
+          "verification": "社團分享座標；活動場館已對照官方資訊，未實機驗證遊戲點位。"
+        }
+      ]
+    },
+    {
+      "id": "paris-lafayette-2026",
+      "details": {
+        "title": "巴黎老佛爺",
+        "summary": "香榭麗舍大道老佛爺百貨特別地點，可獲紅色照片徽章花苗；另有步行2000步任務，獎勵明信片及2025聖誕裝飾花苗。社團座標與官方活動場館交叉核對，未實機驗證。",
+        "timeZone": "Europe/Paris",
+        "startsAt": "2026-11-13T10:00:00+01:00",
+        "endsAt": "2027-01-04T21:00:00+01:00",
+        "annualReset": false
+      },
+      "sources": [
+        "https://pikminbloom.com/en/news/nov26-lafayette-fr",
+        "https://www.facebook.com/groups/405727347718435/posts/1702218821402608"
+      ],
+      "checkedAt": "2026-12-06",
+      "points": [
+        {
+          "id": "37475534-d047-527c-8668-b486a007b68f",
+          "name": "巴黎老佛爺_1 - 香榭麗舍大道店",
+          "latitude": 48.87056,
+          "longitude": 2.30641,
+          "sourceURL": "https://www.facebook.com/groups/405727347718435/posts/1702218821402608",
+          "verification": "社團分享座標；活動場館已對照官方資訊，未實機驗證遊戲點位。"
+        }
+      ]
+    },
+    {
+      "id": "hakodate-mini",
+      "details": {
+        "title": "函館元町",
+        "summary": "免費常設散步，共8處特別地點。互動5處可獲金色禮物貼紙（白）花苗；各點獎勵依官方地圖。12/7日本時間09:00起，每年可參加一次，年度進度12/31結算，並非活動永久結束。需遊戲v158以上；官方要求現地參與，未實機驗證點位。",
+        "timeZone": "Asia/Tokyo",
+        "startsAt": "2026-12-07T09:00:00+09:00",
+        "endsAt": null,
+        "annualReset": true
+      },
+      "sources": [
+        "https://pikminbloom.com/en/news/dec26-hakodateminiwalk",
+        "https://www.google.com/maps/d/kml?forcekml=1&mid=15bk2hRE02ZW69kX9Gf4Ar3W0jBjyJdE"
+      ],
+      "checkedAt": "2026-12-06",
+      "points": [
+        {
+          "id": "85c3a4f7-5e4d-557e-b0aa-0a7ab7f47286",
+          "name": "函館元町_1 - 十字街站",
+          "latitude": 41.7645053213153,
+          "longitude": 140.719416573317,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=15bk2hRE02ZW69kX9Gf4Ar3W0jBjyJdE",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Ticket"
+        },
+        {
+          "id": "c0c10d5c-fac0-5a23-812b-c717d06e12e3",
+          "name": "函館元町_2 - 金森紅磚倉庫",
+          "latitude": 41.766843,
+          "longitude": 140.7166676,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=15bk2hRE02ZW69kX9Gf4Ar3W0jBjyJdE",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Photo Button Badge"
+        },
+        {
+          "id": "a20fd4ac-9ac3-5dc1-82a2-8e31dd38bd91",
+          "name": "函館元町_3 - 函館舊英國領事館",
+          "latitude": 41.7661358421062,
+          "longitude": 140.710385914838,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=15bk2hRE02ZW69kX9Gf4Ar3W0jBjyJdE",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Afternoon Tea"
+        },
+        {
+          "id": "837008d1-ecef-5650-bbcc-1a3405a92654",
+          "name": "函館元町_4 - 元町公園",
+          "latitude": 41.7656516842007,
+          "longitude": 140.709653866791,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=15bk2hRE02ZW69kX9Gf4Ar3W0jBjyJdE",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Park"
+        },
+        {
+          "id": "d8425708-6f9d-5de3-b5a6-c260169c4b61",
+          "name": "函館元町_5 - 八幡坂",
+          "latitude": 41.7638448389665,
+          "longitude": 140.711622790462,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=15bk2hRE02ZW69kX9Gf4Ar3W0jBjyJdE",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Postcard"
+        },
+        {
+          "id": "2b95c7e7-0ae3-5eef-a906-bdd5e4245134",
+          "name": "函館元町_6 - 函館山纜車",
+          "latitude": 41.7609283931578,
+          "longitude": 140.714117909092,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=15bk2hRE02ZW69kX9Gf4Ar3W0jBjyJdE",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Mountain Pin Badge"
+        },
+        {
+          "id": "588e1c09-e27c-51ed-b1b4-32b323f76ec7",
+          "name": "函館元町_7 - 五島軒本店",
+          "latitude": 41.7634107186274,
+          "longitude": 140.716069201574,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=15bk2hRE02ZW69kX9Gf4Ar3W0jBjyJdE",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Restaurant"
+        },
+        {
+          "id": "a578d028-dbd0-558a-932b-b147e2178ba0",
+          "name": "函館元町_8 - 函館地域交流中心",
+          "latitude": 41.7638595561764,
+          "longitude": 140.717088507278,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=15bk2hRE02ZW69kX9Gf4Ar3W0jBjyJdE",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Postcard"
+        }
+      ]
+    },
+    {
+      "id": "ocean-expo-mini",
+      "details": {
+        "title": "沖繩海洋博",
+        "summary": "免費常設散步，共7處特別地點。互動4處可獲金色禮物貼紙（藍）花苗；各點有花苗或明信片。每年可參加一次，年度進度12/31結算，並非活動永久結束。需遊戲v154以上；官方要求現地參與，未實機驗證點位。",
+        "timeZone": "Asia/Tokyo",
+        "startsAt": "2026-10-07T09:00:00+09:00",
+        "endsAt": null,
+        "annualReset": true
+      },
+      "sources": [
+        "https://pikminbloom.com/news/oct26-oceanexpominiwalk",
+        "https://www.google.com/maps/d/kml?forcekml=1&mid=1psf0F_jbPeqTvA9POrWWMYlEJmFAKOo"
+      ],
+      "checkedAt": "2026-12-06",
+      "points": [
+        {
+          "id": "05ff129c-d661-5ccb-85af-be89fde42fc8",
+          "name": "沖繩海洋博_1 - 沖繩美麗海水族館",
+          "latitude": 26.6935113,
+          "longitude": 127.8778507,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1psf0F_jbPeqTvA9POrWWMYlEJmFAKOo",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Postcard"
+        },
+        {
+          "id": "d79b1685-3cbb-500e-90ac-7cce86b6d311",
+          "name": "沖繩海洋博_2 - 海豚劇場",
+          "latitude": 26.6929253164906,
+          "longitude": 127.875831841024,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1psf0F_jbPeqTvA9POrWWMYlEJmFAKOo",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Postcard"
+        },
+        {
+          "id": "be8ea3e2-ea1d-5f68-9c97-df208a3dd768",
+          "name": "沖繩海洋博_3 - 沖繩鄉土村",
+          "latitude": 26.6909372258202,
+          "longitude": 127.87751805062,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1psf0F_jbPeqTvA9POrWWMYlEJmFAKOo",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Summer Sticker"
+        },
+        {
+          "id": "7875b019-977d-5967-8756-e0f392ae469c",
+          "name": "沖繩海洋博_4 - 熱帶夢幻中心",
+          "latitude": 26.6877271301543,
+          "longitude": 127.876156768634,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1psf0F_jbPeqTvA9POrWWMYlEJmFAKOo",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Photo Button Badge"
+        },
+        {
+          "id": "691955f5-2869-5fac-a896-103a5a18dae8",
+          "name": "沖繩海洋博_5 - 海洋文化館",
+          "latitude": 26.690654021767,
+          "longitude": 127.877971577802,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1psf0F_jbPeqTvA9POrWWMYlEJmFAKOo",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Coral"
+        },
+        {
+          "id": "add86ead-10a3-50ac-90f2-d1d9d207a03e",
+          "name": "沖繩海洋博_6 - 翡翠海灘",
+          "latitude": 26.6984686271816,
+          "longitude": 127.878589831227,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1psf0F_jbPeqTvA9POrWWMYlEJmFAKOo",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Gold Seedling: Surfboard Keychain"
+        },
+        {
+          "id": "8d750221-c01a-5bda-b43a-1c888e9da71d",
+          "name": "沖繩海洋博_7 - 夕陽廣場",
+          "latitude": 26.6848806458571,
+          "longitude": 127.875185220507,
+          "sourceURL": "https://www.google.com/maps/d/kml?forcekml=1&mid=1psf0F_jbPeqTvA9POrWWMYlEJmFAKOo",
+          "verification": "官方活動地圖座標；未逐點實機驗證。 地圖獎勵：Postcard"
+        }
+      ]
+    },
+    {
+      "id": "hk-winter-2026",
+      "details": {
+        "title": "香港冬日迷你散步",
+        "summary": "尖沙咀6處特別地點可取得各地點飾品金色花苗及明信片；首次互動取得走2000步任務，獎勵為紅色照片鈕扣徽章花苗。官方會場：海港城、英皇戲院（iSQUARE）、尖沙咀碼頭巴士總站、星光大道／梳士巴利花園草地、K11 Art Mall Piazza露天廣場、K11 MUSEA 6樓Sculpture Park。需遊戲v159以上。官方僅有示意圖，尚未取得可靠經緯度，不能一鍵定位；未將一般商場中心冒充遊戲點。",
+        "timeZone": "Asia/Hong_Kong",
+        "startsAt": "2026-12-11T11:00:00+08:00",
+        "endsAt": "2026-12-21T21:00:00+08:00",
+        "annualReset": false
+      },
+      "sources": [
+        "https://pikminbloom.com/news/dec26-hk-winterminiwalk",
+        "https://lh3.googleusercontent.com/ey6knPXL_MuhuykLOhleoks2wNEwkf9EDmHKJ7uCkUY5J4dzpu0-sL_0ZaOr6gGttzskXio8DVZEFSA6I_gCxV1U7UgZDekQePjmCcBuzQ=s0"
+      ],
+      "checkedAt": "2026-12-11",
+      "points": [],
+      "coordinateAvailability": "unconfirmed"
+    },
+    {
+      "id": "holiday-2026-december",
+      "details": {
+        "title": "12月佳節活動",
+        "summary": "完成活動挑戰取得8色手搖鈴飾品花苗；收集雪花球取得活動獎勵，2025裝飾及裝飾球飾品亦登場。巨大奇異蘑菇日期：12/12–13、19–20、26–27、30–31。需遊戲v158以上。屬一般遊戲活動，無固定領取座標；時間依遊戲所在地當地時間，以下為當地鐘面時間。",
+        "timeZone": "Asia/Taipei",
+        "startsAt": "2026-12-01T00:00:00+08:00",
+        "endsAt": "2026-12-31T23:59:59+08:00",
+        "annualReset": false,
+        "playerLocalTime": true
+      },
+      "sources": [
+        "https://pikminbloom.com/news/dec26-holidayevent"
+      ],
+      "checkedAt": "2026-12-11",
+      "points": [],
+      "coordinateAvailability": "notApplicable"
+    },
+    {
+      "id": "community-day-2026-december",
+      "details": {
+        "title": "12月社群日",
+        "summary": "12/12、13任一天完成10000步可取得酢漿草花徽章；花苗成長1.5倍，種一般花瓣可讓巨大花朵開成酢漿草。須於挑戰當天開啟遊戲，12日未完成的步數不累計到13日。需遊戲v159以上。沒有固定活動座標；時間依遊戲所在地當地時間，以下為當地鐘面時間。",
+        "timeZone": "Asia/Taipei",
+        "startsAt": "2026-12-12T00:00:00+08:00",
+        "endsAt": "2026-12-13T23:59:59+08:00",
+        "annualReset": false,
+        "playerLocalTime": true
+      },
+      "sources": [
+        "https://pikminbloom.com/en/news/dec26-communityday"
+      ],
+      "checkedAt": "2026-12-11",
+      "points": [],
+      "coordinateAvailability": "notApplicable"
+    },
+    {
+      "id": "secret-caves-launch-2026",
+      "details": {
+        "title": "洞窟登場加成",
+        "summary": "神秘洞窟於12/9台北時間09:00開放，等級20可解鎖，需遊戲v158以上。暖身活動期間：探測器每次保證找到兩株花苗、花苗成長加快10%；社群日等50%成長加成時不疊加。本分頁起訖僅指登場加成，不是洞窟功能下線日期。洞窟位置依遊戲地圖及洞窟地圖顯示，沒有可保證固定的活動座標；加成起訖依遊戲所在地當地時間，以下為當地鐘面時間。",
+        "timeZone": "Asia/Taipei",
+        "startsAt": "2026-11-25T10:00:00+08:00",
+        "endsAt": "2027-01-19T23:59:59+08:00",
+        "annualReset": false,
+        "playerLocalTime": true
+      },
+      "sources": [
+        "https://pikminbloom.com/en/news/nov26-secretcaves-update"
+      ],
+      "checkedAt": "2026-12-11",
+      "points": [],
+      "coordinateAvailability": "notApplicable"
+    }
+  ]
+}
