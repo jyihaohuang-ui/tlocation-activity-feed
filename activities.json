@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121101,
+  "revision": 2026121301,
   "events": [
     {
       "id": "jr-tokai-2026",
@@ -570,6 +570,45 @@
         "https://pikminbloom.com/en/news/nov26-secretcaves-update"
       ],
       "checkedAt": "2026-12-11",
+      "points": [],
+      "coordinateAvailability": "notApplicable"
+    },
+    {
+      "id": "journey-taipei-2027-live",
+      "details": {
+        "title": "Pikmin Bloom Journey 2027 臺北實體活動",
+        "summary": "付費實體活動，票價NT$590（含稅），購票時擇一參加2027/1/30或1/31當天09:00–18:00。臺北市內Special Spot路線全程約6公里，可獲地點主題金色花苗、白蝴蝶蘭精華與限定明信片；贈品（活動地圖、紙帽、束口袋、磁鐵燈箱）於松山文創園區文化廣場09:00–18:00領取，場地08:30開放。官方尚未公布完整Special Spot座標，未將一般場館中心冒充活動點，座標待核實。",
+        "timeZone": "Asia/Taipei",
+        "startsAt": "2027-01-30T09:00:00+08:00",
+        "endsAt": "2027-01-31T18:00:00+08:00",
+        "annualReset": false
+      },
+      "sources": [
+        "https://pikminbloom.com/news/jan27-pikminbloomjourney-taipei",
+        "https://pikminbloom.com/pikmin-journey-2027-taipei",
+        "https://www.facebook.com/groups/405727347718435/permalink/1733333448291145/"
+      ],
+      "checkedAt": "2026-12-13",
+      "points": [],
+      "coordinateAvailability": "unconfirmed"
+    },
+    {
+      "id": "journey-taipei-2027-online",
+      "details": {
+        "title": "Pikmin Bloom Journey 2027 臺北線上挑戰",
+        "summary": "付費線上活動，全球可參加，票價US$9.99（或當地等值價格）。完成特殊任務取得紀念徽章與玫瑰花結飾品皮克敏金色花苗；臺北及周邊城市出現節慶蘑菇，可遠端加入。無固定會場，沒有活動座標；時間依遊戲所在地當地時間，以下為當地鐘面時間。",
+        "timeZone": "Asia/Taipei",
+        "startsAt": "2027-02-19T09:00:00+08:00",
+        "endsAt": "2027-02-21T23:59:59+08:00",
+        "annualReset": false,
+        "playerLocalTime": true
+      },
+      "sources": [
+        "https://pikminbloom.com/news/jan27-pikminbloomjourney-taipei",
+        "https://pikminbloom.com/pikmin-journey-2027-taipei",
+        "https://www.facebook.com/groups/405727347718435/permalink/1733236408300849/"
+      ],
+      "checkedAt": "2026-12-13",
       "points": [],
       "coordinateAvailability": "notApplicable"
     }
